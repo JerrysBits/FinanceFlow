@@ -30,7 +30,7 @@ class _MainTabViewState extends State<MainTabView> {
   void initState() {
     super.initState();
     SystemChrome.setEnabledSystemUIMode(SystemUiMode.leanBack);
-    checkAndTruncateBudget();
+    //checkAndTruncateBudget();
 
     if (isFirstLogin) {
       // fetchRemoteTransactions();

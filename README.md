@@ -2,7 +2,6 @@
 FinanceFlow is a personal finance tracking app built using Flutter. The app uses SQLite for local database storage and Firebase for cloud authentication. It has three main sections, accessible through bottom navigation:
 
  - Home View: Displays all transactions for the current month along with visual graphs.
- - Budget View: Shows summaries and graphs of transactions categorized by your predefined budgets.
  - Transaction Calendar: Displays transactions by day in a calendar format.
  - Settings: Contains minor details like username and app preferences.
 
@@ -17,7 +16,11 @@ FinanceFlow is a personal finance tracking app built using Flutter. The app uses
  - User details such as username are stored in Firebase.
 
 # Screenshots:
-<p align="center"> <img src="https://github.com/user-attachments/assets/2794b5b8-2326-41f9-953f-d34311955af6" width="30%" /> <img src="https://github.com/user-attachments/assets/2d9b77c6-a041-4e5e-8b42-fb337130a01f" width="30%" /> <img src="https://github.com/user-attachments/assets/0985d28d-1d23-4b54-9b62-af06c07f6f66" width="30%" /> </p> <p align="center"> <img src="https://github.com/user-attachments/assets/2bafbc00-40fc-4f06-b3d1-de8ecdb41776" width="30%" /> <img src="https://github.com/user-attachments/assets/2e821c28-ec86-460a-9b26-42d4fb3f0383" width="30%" /> <img src="https://github.com/user-attachments/assets/a2dd6c22-1b75-4160-ac1f-18c51edc15be" width="30%" /> </p>
+<p align="center"> <img src="https://github.com/user-attachments/assets/ebbd7d91-fff7-4456-a715-9f38107b77c0" width="30%" /> <img src="https://github.com/user-attachments/assets/1df3e681-e8b4-4e7f-b0e5-71e651f98f4c" width="30%" /> <img src="https://github.com/user-attachments/assets/57bebc08-6f83-40c5-a11b-28f69a28a6c4" width="30%" /> </p> 
+
+<p align="center"> <img src="https://github.com/user-attachments/assets/0919893e-73df-4519-898a-6bb14bf3a53b" width="30%" /> <img src="https://github.com/user-attachments/assets/f804774f-02f2-4785-97a5-b39609ef838f" width="30%" /> <img src="https://github.com/user-attachments/assets/5c034d36-e88e-4fb3-ba8c-e986640ea809" width="30%" /> </p>
+
+<p align="center"> <img src="https://github.com/user-attachments/assets/87a4eea6-dde7-486b-9742-89a8555962a6" width="30%" /> <img src="https://github.com/user-attachments/assets/91cd437e-e99c-4760-92b0-9d26ce0b1cbf" width="30%" /> <img src="https://github.com/user-attachments/assets/14ed75f2-d27d-4d04-8536-bce68f0e13ca" width="30%" /> </p>
 
 # Getting Started
 1. Clone the Project:

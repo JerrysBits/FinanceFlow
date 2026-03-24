@@ -1,7 +1,7 @@
 import 'package:intl/intl.dart';
 import 'package:moneytracker/view/sqflite/db_helper.dart';
 
-Future<void> checkAndTruncateBudget() async {
+/** Future<void> checkAndTruncateBudget() async {
   final dbHelper = DatabaseHelper();
 
   DateTime now = DateTime.now();
@@ -25,3 +25,4 @@ Future<void> checkAndTruncateBudget() async {
     await dbHelper.truncateBudgets();
   }
 }
+**/
