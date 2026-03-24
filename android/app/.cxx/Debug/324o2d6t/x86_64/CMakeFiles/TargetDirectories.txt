@@ -1,0 +1,2 @@
+/Users/kasking/StudioProjects/FinanceFlow/android/app/.cxx/Debug/324o2d6t/x86_64/CMakeFiles/edit_cache.dir
+/Users/kasking/StudioProjects/FinanceFlow/android/app/.cxx/Debug/324o2d6t/x86_64/CMakeFiles/rebuild_cache.dir
